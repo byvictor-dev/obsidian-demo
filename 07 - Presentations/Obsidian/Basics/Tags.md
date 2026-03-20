@@ -1,0 +1,21 @@
+- Denoted with a # and then some text
+- Create categories
+- With tagfolders, can nest and cross
+- Allow effective querying and search - this is how you create _searchability_ for categories
+- Can be used anywhere
+## Good tag vs bad tag?
+- Think of tags like you would usually treat folders
+- Any given note can have many tags
+- I often distinguish between tags in the tags field and tags in the body - tags in the frontmatter tags field are intended to categorise the document, where tags inline are often specific to content - they reference the category, rather than adding it.
+    - This is a soft, semantic difference. Bases allow you to query against the differences, but that's not well-supported. It just helps me think about my notes.
+- Good tags present high utility categories
+    - It is ok for them to be fuzzy - this should map to the broad categories or concepts you think in, rather than some abstract, rigorous structure. You can have many tags on the same thing, use them!
+    - I also use tags to tell me what things I still need to do to a note - eg #Unprocessed for documents that have not been processed.
+- Tags can be applied with a template - this gives good defaults with a little prep.
+- Tags can be edited and have the edits propagated - this is probably the easiest option to reorganise or recategorise notes
+- Have a naming convention preplanned - spaces are not allowed, and most people will get annoyed at inconsistent casing and naming
+- Bad tags have low utility
+    - Non-specific
+    - Don't have an action or category association
+    - Are duplicates of other tags with different casings
+    - Don't line up with any of the concepts you think about this thing in

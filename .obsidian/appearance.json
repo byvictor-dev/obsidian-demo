@@ -1,0 +1,10 @@
+{
+  "theme": "obsidian",
+  "accentColor": "#5ff55c",
+  "cssTheme": "Vauxhall",
+  "enabledCssSnippets": [
+    "list_colours",
+    "Colored Sidebar Items Short",
+    "Headers"
+  ]
+}

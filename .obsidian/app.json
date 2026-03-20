@@ -1,0 +1,22 @@
+{
+  "focusNewTab": false,
+  "showLineNumber": true,
+  "useTab": false,
+  "trashOption": "none",
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": true,
+  "attachmentFolderPath": "01 - Assets",
+  "tabSize": 2,
+  "smartIndentList": true,
+  "readableLineLength": false,
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "showInlineTitle": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "06 - Inbox"
+}

@@ -1,0 +1,14 @@
+- ctrl-o - Fuzzy open, similar to IDE
+- ctrl-f - Find in doc
+- ctrl-shift-f - Search
+    - Uses "and" between terms by default
+        - OR is the logical operator
+    - Brackets work
+    - - is not
+    - Operators:
+        - https://obsidian.md/help/plugins/search
+    - Properties:
+        - `[PropertyName]` to find items with property
+        - `[PropertyName: value (value2 OR value3)]` to find items with property with value
+    - Supports regex
+    - Can be embedded in notes

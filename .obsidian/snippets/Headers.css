@@ -1,0 +1,99 @@
+:root {
+  /* ================================ Colors ================================ */
+  --red: #e22c3c;                /* Default: None */
+  --red-orange: #e9404b;         /* Default: None */
+  --orange: #ee6748;             /* Default: None */
+  --amber: #fa9f50;              /* Default: None */
+  --yellow: #ffd85e;             /* Default: None */
+  --lime: #97e768;               /* Default: None */
+  --mint: #52eea3;               /* Default: H1 */
+  --cyan: #51e1e9;               /* Default: None */
+  --cool-cyan: #43cfea;          /* Default: H2 */
+  --light-blue: #54b6f8;         /* Default: None */
+  --blue: #437cf3;               /* Default: H3 */
+  --blue-violet: #6f51f4;        /* Default: None */
+  --violet: #9446f8;             /* Default: H4 */
+  --purple: #c952ed;             /* Default: None */
+  --magenta: #e54f9b;            /* Default: H5 */
+  --hot-red: #e3365e;            /* Default: H6 */
+  --cool-gray: #515768;          /* Default: None */
+}
+
+/* Light Theme Specific Properties */
+.theme-light {
+  --contrast-color: var(--shadow);
+  --default-text-color: var(--shadow);
+  --bg-contrast-amount: 70%;
+  --fg-contrast-amount: 30%;
+  --medium-contrast-amount: 60%;
+  --active-contrast-amount: 30%;
+
+  /* Darker Versions of Bright Colors for Light Theme */
+  --yellow: color-mix(in srgb, #ffd85e 90%, var(--shadow));
+  --lime: color-mix(in srgb, #97e768 90%, var(--shadow));
+  --mint: color-mix(in srgb, #52eea3 85%, var(--shadow));
+  --cyan: color-mix(in srgb, #51e1e9 85%, var(--shadow));
+  --cool-cyan: color-mix(in srgb, #43cfea 85%, var(--shadow));
+  --light-blue: color-mix(in srgb, #54b6f8 90%, var(--shadow));
+}
+
+/* Dark Theme Specific Properties */
+.theme-dark {
+  --contrast-color: var(--highlight);
+  --bg-contrast-amount: 15%;
+  --fg-contrast-amount: 40%;
+  --medium-contrast-amount: 20%;
+  --active-contrast-amount: 10%;
+  --list-marker-color: color-mix(in srgb, #52eea3 70%, var(--shadow));
+}
+
+.cm-header {
+  color: var(--color);
+  --nav-item-color-hover: color-mix(
+    in srgb,
+    var(--color) var(--fg-contrast-amount),
+    var(--contrast-color)
+  );
+  --nav-item-background-hover: color-mix(
+    in srgb,
+    var(--color) var(--bg-contrast-amount),
+    transparent
+  );
+  --background-modifier-border-focus: color-mix(
+    in srgb,
+    var(--color) 40%,
+    transparent
+  );
+  --nav-collapse-icon-color: color-mix(in srgb, var(--color) 60%, transparent);
+}
+
+/* ------------------------------- H1 -------------------------------- */
+.cm-header-1 {
+  --color: var(--mint);
+}
+
+/* ------------------------------- H2 -------------------------------- */
+.cm-header-2 {
+  --color: var(--cool-cyan);
+}
+
+/* ------------------------------- H3 -------------------------------- */
+.cm-header-3 {
+  --color: var(--blue);
+}
+
+/* ------------------------------- H4 -------------------------------- */
+.cm-header-4 {
+  --color: var(--violet);
+}
+
+/* ------------------------------- H5 -------------------------------- */
+.cm-header-5 {
+  --color: var(--magenta);
+}
+
+/* ------------------------------- H6 -------------------------------- */
+.cm-header-6 {
+  --color: var(--hot-red);
+}
+
